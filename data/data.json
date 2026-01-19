@@ -1,0 +1,58 @@
+[
+    {
+        "nama": "Daho",
+        "no_hp": "082276732188",
+        "layanan": "Reguler",
+        "jarak": 5,
+        "total_biaya": 23000
+    },
+    {
+        "nama": "Cleo",
+        "no_hp": "085421565587",
+        "layanan": "Same Day",
+        "jarak": 7,
+        "total_biaya": 50000
+    },
+    {
+        "nama": "Cleo",
+        "no_hp": "085421565587",
+        "layanan": "Same Day",
+        "jarak": 7,
+        "total_biaya": 50000
+    },
+    {
+        "nama": "Daho",
+        "no_hp": "085421565587",
+        "layanan": "Drone Delivery",
+        "jarak": 9,
+        "total_biaya": 120000
+    },
+    {
+        "nama": "Cleo",
+        "no_hp": "082276732188",
+        "layanan": "Same Day",
+        "jarak": 1,
+        "total_biaya": 20000
+    },
+    {
+        "nama": "Cleo",
+        "no_hp": "085421565587",
+        "layanan": "Instant",
+        "jarak": 9,
+        "total_biaya": 83000
+    },
+    {
+        "nama": "Daho",
+        "no_hp": "082276732188",
+        "layanan": "Drone Delivery",
+        "jarak": 5,
+        "total_biaya": 80000
+    },
+    {
+        "nama": "goo",
+        "no_hp": "098765312123",
+        "layanan": "Ekspres",
+        "jarak": 10,
+        "total_biaya": 50000
+    }
+]
